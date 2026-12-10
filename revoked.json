@@ -1,10 +1,8 @@
 {
  "42": {
   "product": 42,
-  "issued": 1796862891869,
-  "ids": [
-   "12e0e7a943a2"
-  ],
-  "sig": "Or+qpzFtUZR0VSp5wQiGGPOkGWDCTe8rSRgUwvtU26tWW6PIj61mGx36i7XK/YG5kKMN5pK7/SJxmAj4Tf0UAQ=="
+  "issued": 1796862928502,
+  "ids": [],
+  "sig": "VWnXN43dTYnePPjk7NNrnVaXH/xhKaJEg1X+MU+XGKMMg47I6r4riBYFXVUHCnFLmekvcT23A78i6vsFI0d2BA=="
  }
 }
